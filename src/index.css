@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+@import url(https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;600;800;900&display=swap);
+
+body {
+  font-family: 'Roboto', sans-serif;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1400px;
+  height: auto;
+  padding: 1px 29px;
+  margin: auto;
+}
+
+.subtitle {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px #B4B4B4 solid;
+  padding-bottom: 10px;
+}
+
+.subtitle button {
+  background-color: rgba(255, 0, 0, 0);
+  border: none;
+}
+
+.subtitle h1 {
+  font-weight: 500;
+  font-size: 32px;
+  color: #0C0C0C;
+}

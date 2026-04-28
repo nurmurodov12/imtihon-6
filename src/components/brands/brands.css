@@ -1,0 +1,146 @@
+.brands {
+    padding-bottom: 40px;
+}
+
+.brands-img {
+    display: flex;
+    /* justify-content: space-evenly; */
+    gap: 80px;
+    width: 100%;
+}
+
+.brands-img {
+    padding-top: 90px;
+
+}
+
+.watch {
+    width: 100%;
+    margin-top: 100px;
+    background-color: #223949;
+    display: flex;
+    height: 420px;
+    gap: 50px;
+
+    border-radius: 8px;
+    overflow: hidden;
+    align-items: center;
+    position: relative;
+}
+
+
+.watch-right img {
+    width: 500px;
+    position: relative;
+    z-index: 100;
+}
+
+.watch-left h1 {
+    font-weight: 500;
+    font-size: 44px;
+    color: white;
+    letter-spacing: 4px;
+}
+
+.watch-left p {
+    font-weight: 300;
+    color: white;
+    font-size: 24px;
+    padding-top: 10px;
+    padding-bottom: 30px;
+}
+
+.watch-left button {
+    width: 68px;
+    height: 35px;
+    background-color: #FF6951;
+    border-radius: 8px;
+    margin-left: 38%;
+    border: 0;
+    color: #223949;
+}
+
+.watch-left {
+    padding-left: 80px;
+}
+
+.watch-right {
+    padding-left: 150px;
+    position: relative;
+}
+
+.back-right {
+    width: 800px;
+    height: 655px;
+    background-color: #FF6951;
+    border-radius: 50%;
+    position: absolute;
+    right: -300px;
+}
+
+@media(max-width: 1024px) {
+    .brands-img {
+        /* width: ; */
+        flex-wrap: wrap;
+    }
+
+    .watch-left h1 {
+        font-size: 30px;
+    }
+
+    .watch-right img {
+        width: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .watch {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .back-right {
+        /* display: none; */
+        width: 550px;
+
+    }
+
+    .watch-left p {
+
+        z-index: 100;
+        position: relative;
+    }
+
+    .watch-left h1 {
+        font-size: 25px;
+        text-align: center;
+    }
+
+    .watch-right img {
+        width: 300px;
+    }
+
+    .watch-left button {
+        position: relative;
+        z-index: 100;
+    }
+}
+
+@media(max-width: 640px) {
+    .back-right {
+        display: none;
+    }
+
+    
+}
+@media(max-width: 480px) {
+    .watch {
+        align-items: start;
+        /* padding-left: 10px; */
+    }
+
+    .watch-right img {
+        width: 200px;
+    }
+}

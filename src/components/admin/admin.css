@@ -1,0 +1,46 @@
+.admin {
+    padding-top: 50px;
+    display: flex;
+    gap: 150px;
+}
+
+.form-admin input{
+    width: 220px;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    outline: none;
+}
+
+.admin-title {
+    font-weight: 500;
+    font-size: 25px;
+
+    padding-bottom: 10px;
+}
+
+.form-admin button {
+    width: 220px;
+    height: 30px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 0;
+    cursor: pointer;
+}
+
+.admin-products {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.admin-product {
+    display: flex;
+    gap: 50px;
+}
+
+#delete {
+    color: red;
+    
+    cursor: pointer;
+}
