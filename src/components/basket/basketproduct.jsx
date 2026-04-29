@@ -1,8 +1,16 @@
 import React from "react";
 
-const Basketproduct = ({ title, price, stars, image,deleteProductToBasket,id }) => {
+const Basketproduct = ({
+  title,
+  price,
+  stars,
+  image,
+  deleteProductToBasket,
+  id
+}) => {
 
-    
+  
+  
   return (
     <div className="basket-product">
       <img src={image} alt="" />
@@ -15,7 +23,10 @@ const Basketproduct = ({ title, price, stars, image,deleteProductToBasket,id }) 
       </div>
 
       <div className="prices-basket">
-        <i onClick={() => deleteProductToBasket(id)} class="fa-solid fa-trash"></i>
+        <i
+          onClick={() => deleteProductToBasket(id)}
+          class="fa-solid fa-trash"
+        ></i>
         <h1>${price}</h1>
       </div>
     </div>

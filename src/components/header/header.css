@@ -59,6 +59,10 @@
     align-items: center;
 }
 
+.link {
+    display: flex;
+    align-items: center;
+}
 
 @media(max-width: 768px) {
     .nav-info ul {

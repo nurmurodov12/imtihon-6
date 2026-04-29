@@ -2,11 +2,16 @@ import React from "react";
 import "./basket.css";
 import Basketproduct from "./basketproduct";
 
-const Basket = ({ basketProductToBasket }) => {
-  function deleteProductToBasket(id) {
-    
-  }
+const Basket = ({ basketProductToBasket, setBasketProductToBasket }) => {
 
+  function deleteProductToBasket(id) {
+    const deleteProductState = basketProductToBasket.filter((val) => {
+      return val.id !== id 
+    })
+
+    setBasketProductToBasket(deleteProductState)
+
+  }
   
 
   return (
@@ -27,12 +32,12 @@ const Basket = ({ basketProductToBasket }) => {
           return (
             <Basketproduct
               key={val.id}
-              id={val.id}
               title={val.title}
               price={val.price}
               stars={val.stars}
               image={val.image}
               deleteProductToBasket={deleteProductToBasket}
+              id={val.id}
             />
           );
         })}

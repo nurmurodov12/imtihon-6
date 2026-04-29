@@ -3,7 +3,7 @@ import logo from "../../image/logo.png";
 import "./header.css";
 import { Link } from "react-router-dom";
 
-const Header = () => {
+const Header = ({basketProductToBasket}) => {
   return (
     <div className="container">
       <div className="nav">
@@ -38,8 +38,9 @@ const Header = () => {
         <div className="nav-contact">
           <div>
             <i className="fa-regular fa-heart"></i>
-            <Link to={"/basket"}>
-              <i className="fa-solid fa-basket-shopping"></i>
+            <Link to={"/basket"} className="link">
+              <i className="fa-solid fa-basket-shopping"></i> 
+              {basketProductToBasket.length > 0 ? <p>{basketProductToBasket.length}</p> : ""}
             </Link>
           </div>
           <Link to={"/admin"}>
