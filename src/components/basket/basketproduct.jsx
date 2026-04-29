@@ -6,11 +6,8 @@ const Basketproduct = ({
   stars,
   image,
   deleteProductToBasket,
-  id
+  id,
 }) => {
-
-  
-  
   return (
     <div className="basket-product">
       <img src={image} alt="" />

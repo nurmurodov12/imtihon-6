@@ -88,10 +88,10 @@
 
 @media (max-width: 480px) {
     .nav-info {
-        display: none;
+        /* display: none; */
     }
 
     .nav {
-        flex-direction: row;
+        /* flex-direction: row; */
     }
 }

@@ -4,6 +4,7 @@ import { useState } from "react";
 
 const Admin = () => {
   const [data, setData] = useState([]);
+  const [loading, setLoading] = useState(false)
 
   const [productTitle, setProductTitle] = useState("");
   const [productPrice, setProductPrice] = useState("");
@@ -12,11 +13,13 @@ const Admin = () => {
 
   useEffect(() => {
     const adminData = async () => {
+      setLoading(true)
       const response = await fetch(
         "https://69c558688a5b6e2dec2c41b6.mockapi.io/imtihon",
       );
       const responseJson = await response.json();
       setData(responseJson);
+      setLoading(false)
     };
     adminData();
   }, []);
@@ -42,7 +45,6 @@ const Admin = () => {
     setProductPrice("");
     setProductStars("");
   };
-
   const deleteProduct = async (id) => {
     fetch(`https://69c558688a5b6e2dec2c41b6.mockapi.io/imtihon/${id}`, {
       method: "DELETE",
@@ -89,11 +91,12 @@ const Admin = () => {
       </div>
 
       <div className="admin-products">
+        {loading ? <h1>Loading...</h1> : ""}
         {data.map((val) => {
           return (
             <div className="admin-product">
-              <h2>{val.title}</h2>
-              <p>${val.price}.00</p>
+              <h2 className="admin-title-product">{val.title}</h2>
+              <p className="admin-price">${val.price}.00</p>
               <i id="delete"
                 class="fa-solid fa-trash"
                 onClick={() => deleteProduct(val.id)}

@@ -72,6 +72,7 @@
 .product-top img {
     width: 256px;
     height: 190px;
+    object-fit: contain;
 }
 
 .plus {
@@ -88,6 +89,7 @@
     color: #000000;
     padding: 27px 1px;
     height: 53px;
+    width: 100px;
 }
 
 .prices {

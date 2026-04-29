@@ -1,5 +1,6 @@
 .basket {
     padding: 40px;
+    width: 100%;
 }
 
 .basket-title {
@@ -62,4 +63,27 @@
 .prices-basket i {
     color: rgb(239, 15, 15);
     cursor: pointer;
+}
+
+@media(max-width: 480px) {
+    .basket-product {
+        width: 390px;
+        gap: 10px;
+        height: 150px;
+        margin-left: -20px;
+    }
+
+    .basket-product img {
+        width: 110px;
+        height: 100%;
+    }
+
+    .title-product {
+        font-size: 20px;
+    }
+
+    .prices-basket {
+        font-size: 10px;
+        margin-left: -300px;
+    }
 }
