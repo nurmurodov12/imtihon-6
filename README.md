@@ -1,2 +1,1 @@
-
-imtihon-6-beta.vercel.app
+https://imtihon-6-beta.vercel.app/
