@@ -8,6 +8,9 @@
     padding-left: 40px;
     display: flex;
     flex-direction: column;
+
+    position: relative;
+    bottom: -150px;
 }
 
 .footer-top {

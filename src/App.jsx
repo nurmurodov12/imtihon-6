@@ -20,23 +20,32 @@ function App() {
   return (
     <div className="">
       <BrowserRouter>
-        <Header basketProductToBasket={basketProductToBasket} />
-        <Routes>
-          <Route
-            path="/"
-            element={<Asosiy basketProducts={basketProducts} />}
-          />
-          <Route
-            path="/products"
-            element={<Products basketProducts={basketProducts} />}
-          />
-          <Route
-            path="/basket"
-            element={<Basket basketProductToBasket={basketProductToBasket} setBasketProductToBasket={setBasketProductToBasket}/>}
-          />
-          <Route path="/admin" element={<Admin />} />
-        </Routes>
-        <Footer />
+        <div className="app">
+          <Header basketProductToBasket={basketProductToBasket} />
+          <div className="main-content">
+            <Routes>
+              <Route
+                path="/"
+                element={<Asosiy basketProducts={basketProducts} />}
+              />
+              <Route
+                path="/products"
+                element={<Products basketProducts={basketProducts} />}
+              />
+              <Route
+                path="/basket"
+                element={
+                  <Basket
+                    basketProductToBasket={basketProductToBasket}
+                    setBasketProductToBasket={setBasketProductToBasket}
+                  />
+                }
+              />
+              <Route path="/admin" element={<Admin />} />
+            </Routes>
+          </div>
+          <Footer className="footer"/>
+        </div>
       </BrowserRouter>
     </div>
   );
